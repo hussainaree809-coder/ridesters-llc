@@ -59,17 +59,10 @@ body {
 }
 
 
-@media (min-width: 992px) {
-    .navbar-nav {
-        gap: 20px;
-    }
-
-}
-
-
 @media (max-width: 991px) {
     .navbar-brand {
         margin-left: 0 !important;
+        font-size: 24px;
     }
 
     .navbar-nav {
@@ -77,17 +70,28 @@ body {
         padding: 20px 0;
         text-align: center;
         gap: 15px;
+        width: 100%;
     }
+
+   
+    .nav-item {
+        width: 50%;
+    }
+
 
     .ms-lg-3 {
         margin-left: 0 !important;
         margin-top: 10px;
+        display: flex;
+        justify-content: center;
     }
 
     .btn-orange {
-        width: 50%;
+        width: 60%;
+        display: inline-block;
     }
 }
+
 
 @media (max-width: 450px) {
     .navbar-brand {
@@ -95,10 +99,22 @@ body {
     }
 
     .btn-orange {
-        width: 100%;
+        width: 100%; 
+    }
+
+    .navbar-toggler {
+        padding: 4px 8px; 
     }
 }
 
+
+@media (min-width: 992px) {
+    .navbar-nav {
+        display: flex;
+        flex-direction: row;
+        gap: 25px;
+    }
+}
 
 
 
@@ -1959,7 +1975,7 @@ input[type="range"]::-moz-range-thumb {
     opacity: 0.9;
 }
 
-/* Responsive Adjustments */
+
 @media (max-width: 992px) {
     .rent-card-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -1972,22 +1988,21 @@ input[type="range"]::-moz-range-thumb {
     }
 }
 
-/* --- FULL RESPONSIVE UPDATES --- */
 
 @media (max-width: 1200px) {
     .rent-card-grid {
-        grid-template-columns: repeat(2, 1fr); /* Tablets par 2 cards */
+        grid-template-columns: repeat(2, 1fr); 
     }
 }
 
 @media (max-width: 991px) {
     .rent-sidebar {
-        width: 100%; /* Sidebar full width ho jayega */
+        width: 100%; 
         margin-bottom: 50px;
     }
     
     .price-section {
-        width: 100%; /* Price box bhi full width */
+        width: 100%;
     }
 
     .rent-card-grid {
@@ -1996,28 +2011,28 @@ input[type="range"]::-moz-range-thumb {
 }
 
 @media (max-width: 768px) {
-    /* Pagination ko mobile par set karne ke liye */
+
     .pagi-container {
         gap: 10px;
-        flex-wrap: wrap; /* Agar jagah kam ho toh niche move ho jaye */
+        flex-wrap: wrap; 
     }
 
     .pagi-info {
-        order: 3; /* Mobile par text niche aa jaye buttons ke */
+        order: 3; 
         width: 100%;
         justify-content: center;
         margin-top: 15px;
     }
 
     .pagi-btn {
-        width: 40px; /* Buttons thode chhote */
+        width: 40px;
         height: 40px;
     }
 }
 
 @media (max-width: 576px) {
     .rent-card-grid {
-        grid-template-columns: 1fr; /* Mobile par 1 card */
+        grid-template-columns: 1fr; 
     }
 
     .rent-sort-container {
@@ -2034,8 +2049,139 @@ input[type="range"]::-moz-range-thumb {
         padding-left: 20px;
     }
     
-    /* Search bar mobile par thodi chhoti */
+  
     .rent-search-wrapper {
         height: 55px;
+    }
+}
+
+
+/* -----------------------------------------REVIEWS PAGE CSS START------------------------------------------------------- */
+
+
+.our-section-reviews  .our-section{
+
+margin-top: 0;
+}
+
+.testimonial-vertical-container {
+    display: flex;
+    flex-direction: column; 
+    gap: 25px;
+    max-width: 1200px; 
+    margin: 0 auto;
+}
+
+
+.testimonial-vertical-container:hover .our-client-card {
+    background-color: #FAFAFA; 
+    border-color: transparent;
+    transform: scale(0.99); 
+}
+
+.testimonial-vertical-container .our-client-card:hover {
+    background-color: #ffffff; 
+    transform: scale(1);      
+    box-shadow: 0px 15px 45px rgba(0, 0, 0, 0.1); 
+    border: 1px solid #f0f0f0; 
+    z-index: 10;
+}
+
+.our-client-card {
+    transition: background-color 0.4s ease, transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+
+.card-header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+
+.our-client-card.active {   
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+
+.quote-icon {
+    margin-bottom: 0 !important; 
+}
+
+.quote-icon img {
+    width: 40px !important;
+    opacity: 0.2; 
+}
+
+.our-client-card.active .quote-icon img,
+.our-client-card:hover .quote-icon img {
+    opacity: 1;
+    content: url('images/qoute-img-orange.png'); 
+}
+
+
+@media (max-width: 768px) {
+    .card-header-flex {
+        flex-direction: row; 
+    }
+}
+
+
+@media (max-width: 992px) {
+    .testimonial-vertical-container {
+        max-width: 90%; 
+    }
+    .our-client-card {
+        padding: 30px; 
+    }
+}
+
+
+@media (max-width: 768px) {
+    .our-section {
+        margin-top: 30px; 
+        padding-bottom: 50px;
+    }
+
+    .card-header-flex {
+        gap: 10px; 
+    }
+
+    .client-info img {
+        width: 50px; 
+        height: 50px;
+    }
+
+    .client-details h4 {
+        font-size: 15px; 
+    }
+
+    .quote-icon img {
+        width: 30px !important; 
+    }
+
+    .our-client-card p {
+        font-size: 14px; 
+        line-height: 1.6;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .our-client-card {
+        padding: 20px; 
+    }
+
+    .testimonial-vertical-container {
+        gap: 15px; 
+    }
+
+    .card-header-flex {
+        flex-wrap: wrap; 
+    }
+    
+    .testimonial-vertical-container:hover .our-client-card {
+        transform: none; 
     }
 }
