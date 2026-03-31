@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Enter your description here" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <title>RIDESTERS LLC</title>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">RIDESTERS LLC</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link " href="about-Us.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active text-orange" href="rent-a-car.html">Rent A Car</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#">Reviews</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-orange text-white px-4" href="#">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- RENT A Page Section -->
+    <section class="custom-about-hero">
+        <div class="container text-center">
+            <h1 class="hero-main-text">Rent a Car</h1>
+            <p class="hero-sub-text">Home \ <span class="active-link">Rent a Car</span></p>
+        </div>
+    </section>
+
+    <!-- Main -->
+    <div class="container my-5">
+        <div class="row">
+
+            <aside class="col-lg-3">
+                <div class="rent-sidebar">
+                    <div class="rent-search-wrapper">
+                        <input type="text" placeholder="Search..">
+                        <button class="rent-search-btn">
+                            <img src="images/search-vector.png" alt="Search">
+                        </button>
+                    </div>
+                    <div class="price-section">
+                        <h3 class="section-title">PRICE</h3>
+                        <div class="price-slider-container">
+                            <div class="slider-track" id="track"></div>
+                            <input type="range" min="0" max="1000" value="200" id="slider-1" oninput="slideOne()">
+                            <input type="range" min="0" max="1000" value="800" id="slider-2" oninput="slideTwo()">
+                        </div>
+                        <div class="price-labels">
+                            <span>Min.</span>
+                            <span>Max.</span>
+                        </div>
+                    </div>
+
+                    <div class="category-section">
+                        <h3 class="section-title">CATEGORIES</h3>
+                        <ul class="rent-category-list">
+                            <li class="active">
+                                <img src="images/loading-vector.png" class="nav-icon" alt="All Cars"> All Cars
+                            </li>
+                            <li>
+                                <img src="images/loading-vector.png" class="nav-icon" alt="Sedan"> Sedan
+                            </li>
+                            <li>
+                                <img src="images/loading-vector.png" class="nav-icon" alt="Coupe"> Coupe
+                            </li>
+                            <li>
+                                <img src="images/loading-vector.png" class="nav-icon" alt="4x4"> 4x4
+                            </li>
+                            <li>
+                                <img src="images/loading-vector.png" class="nav-icon" alt="AWD"> AWD
+                            </li>
+                            <li>
+                                <img src="images/loading-vector.png" class="nav-icon" alt="RWD"> RWD
+                            </li>
+                            <li>
+                                <img src="images/loading-vector.png" class="nav-icon" alt="FWD"> FWD
+                            </li>
+
+                        </ul>
+                    </div>
+
+                </div>
+            </aside>
+
+            <main class="col-lg-9">
+                <div class="d-flex justify-content-end mb-4">
+                    <div class="rent-sort-container">
+                        <span class="sort-label">Sort by:</span>
+                        <select class="rent-sort-select">
+                            <option>Latest</option>
+                            <option>Sports Car</option>
+                            <option>Sedan</option>
+                            <option>Fortuners</option>
+                            <option>Available</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Car Grid -->
+                <div class="rent-card-grid">
+                    <div class="car-card">
+                        <div class="car-img-box">
+                            <img src="images/Luxury-Car-Card-1.png" alt="">
+                        </div>
+                        <div class="car-content">
+                            <h3>FERRARI 458 ITALIA</h3>
+                            <div class="car-meta">
+                                <span><img src="images/ae82f77f83556760dff04c660cb7b3c4e94a6f61.png" alt=""> 3
+                                    Passengers</span>
+                                <span><img src="images/da596f7360889db55218a043054e05f926eceb10.png" alt="">
+                                    Manual</span>
+                            </div>
+                            <p>Lorem Ipsum has been the industry's standard dummy text ever since...</p>
+                            <div class="car-footer">
+                                <span class="price"><strong>$200</strong>/Day</span>
+                                <a href="#" class="book-btn">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="car-card">
+                        <div class="car-img-box">
+                            <img src="images/Luxury-Car-Card-2.png" alt="">
+                        </div>
+                        <div class="car-content">
+                            <h3>FERRARI 458 ITALIA</h3>
+                            <div class="car-meta">
+                                <span><img src="images/ae82f77f83556760dff04c660cb7b3c4e94a6f61.png" alt=""> 3
+                                    Passengers</span>
+                                <span><img src="images/da596f7360889db55218a043054e05f926eceb10.png" alt="">
+                                    Manual</span>
+                            </div>
+                            <p>Lorem Ipsum has been the industry's standard dummy text ever since...</p>
+                            <div class="car-footer">
+                                <span class="price"><strong>$200</strong>/Day</span>
+                                <a href="#" class="book-btn">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="car-card">
+                        <div class="car-img-box">
+                            <img src="images/Luxury-Car-Card-3.png" alt="">
+                        </div>
+                        <div class="car-content">
+                            <h3>BMW 3-SERIES</h3>
+                            <div class="car-meta">
+                                <span><img src="images/ae82f77f83556760dff04c660cb7b3c4e94a6f61.png" alt=""> 3
+                                    Passengers</span>
+                                <span><img src="images/da596f7360889db55218a043054e05f926eceb10.png" alt="">
+                                    Manual</span>
+                            </div>
+                            <p>Lorem Ipsum has been the industry's standard dummy text ever since...</p>
+                            <div class="car-footer">
+                                <span class="price"><strong>$200</strong>/Day</span>
+                                <a href="#" class="book-btn">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="car-card">
+                        <div class="car-img-box">
+                            <img src="images/Luxury-Car-Card-4.png" alt="">
+                        </div>
+                        <div class="car-content">
+                            <h3>MERCEDES-BENZ E-CLASS</h3>
+                            <div class="car-meta">
+                                <span><img src="images/ae82f77f83556760dff04c660cb7b3c4e94a6f61.png" alt=""> 3
+                                    Passengers</span>
+                                <span><img src="images/da596f7360889db55218a043054e05f926eceb10.png" alt="">
+                                    Manual</span>
+                            </div>
+                            <p>Lorem Ipsum has been the industry's standard dummy text ever since...</p>
+                            <div class="car-footer">
+                                <span class="price"><strong>$200</strong>/Day</span>
+                                <a href="#" class="book-btn">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="car-card">
+                        <div class="car-img-box">
+                            <img src="images/Luxury-Car-Card-5.png" alt="">
+                        </div>
+                        <div class="car-content">
+                            <h3>FORD MUSTANG</h3>
+                            <div class="car-meta">
+                                <span><img src="images/ae82f77f83556760dff04c660cb7b3c4e94a6f61.png" alt=""> 3
+                                    Passengers</span>
+                                <span><img src="images/da596f7360889db55218a043054e05f926eceb10.png" alt="">
+                                    Manual</span>
+                            </div>
+                            <p>Lorem Ipsum has been the industry's standard dummy text ever since...</p>
+                            <div class="car-footer">
+                                <span class="price"><strong>$200</strong>/Day</span>
+                                <a href="#" class="book-btn">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="car-card">
+                        <div class="car-img-box">
+                            <img src="images/Luxury-Car-Card-6.png" alt="">
+                        </div>
+                        <div class="car-content">
+                            <h3>HONDA CIVIC</h3>
+                            <div class="car-meta">
+                                <span><img src="images/ae82f77f83556760dff04c660cb7b3c4e94a6f61.png" alt=""> 3
+                                    Passengers</span>
+                                <span><img src="images/da596f7360889db55218a043054e05f926eceb10.png" alt="">
+                                    Manual</span>
+                            </div>
+                            <p>Lorem Ipsum has been the industry's standard dummy text ever since...</p>
+                            <div class="car-footer">
+                                <span class="price"><strong>$200</strong>/Day</span>
+                                <a href="#" class="book-btn">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="car-card">
+                        <div class="car-img-box">
+                            <img src="images/Luxury-Car-Card-7.png" alt="">
+                        </div>
+                        <div class="car-content">
+                            <h3>CHEVROLET CORVETTE</h3>
+                            <div class="car-meta">
+                                <span><img src="images/ae82f77f83556760dff04c660cb7b3c4e94a6f61.png" alt=""> 3
+                                    Passengers</span>
+                                <span><img src="images/da596f7360889db55218a043054e05f926eceb10.png" alt="">
+                                    Manual</span>
+                            </div>
+                            <p>Lorem Ipsum has been the industry's standard dummy text ever since...</p>
+                            <div class="car-footer">
+                                <span class="price"><strong>$200</strong>/Day</span>
+                                <a href="#" class="book-btn">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="car-card">
+                        <div class="car-img-box">
+                            <img src="images/Luxury-Car-Card-8.png" alt="">
+                        </div>
+                        <div class="car-content">
+                            <h3>AUDI A4</h3>
+                            <div class="car-meta">
+                                <span><img src="images/ae82f77f83556760dff04c660cb7b3c4e94a6f61.png" alt=""> 3
+                                    Passengers</span>
+                                <span><img src="images/da596f7360889db55218a043054e05f926eceb10.png" alt="">
+                                    Manual</span>
+                            </div>
+                            <p>Lorem Ipsum has been the industry's standard dummy text ever since...</p>
+                            <div class="car-footer">
+                                <span class="price"><strong>$200</strong>/Day</span>
+                                <a href="#" class="book-btn">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="car-card">
+                        <div class="car-img-box">
+                            <img src="images/Luxury-Car-Card-8.png" alt="">
+                        </div>
+                        <div class="car-content">
+                            <h3>AUDI A4</h3>
+                            <div class="car-meta">
+                                <span><img src="images/ae82f77f83556760dff04c660cb7b3c4e94a6f61.png" alt=""> 3
+                                    Passengers</span>
+                                <span><img src="images/da596f7360889db55218a043054e05f926eceb10.png" alt="">
+                                    Manual</span>
+                            </div>
+                            <p>Lorem Ipsum has been the industry's standard dummy text ever since...</p>
+                            <div class="car-footer">
+                                <span class="price"><strong>$200</strong>/Day</span>
+                                <a href="#" class="book-btn">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pagi-container mt-5">
+                        <a href="#" class="pagi-btn pagi-prev-btn">&lt;</a>
+                        <div class="pagi-info">
+                            <span class="pagi-label">Page</span>
+                            <span class="pagi-current-box">5</span>
+                            <span class="pagi-total">of 80</span>
+                        </div>
+                        <a href="#" class="pagi-btn pagi-next-btn active-state">&gt;</a>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+
+
+    <!-- Footer section -->
+
+    <footer class="footer-section">
+        <div class="footer-container">
+            <div class="footer-top">
+                <h2 class="footer-logo">RIDESTERS LLC</h2>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="active-social"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>LINKS</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about-Us.html">About Us</a></li>
+                        <li><a href="rent-a-car.html">Rent A Car</a></li>
+                        <li><a href="#">Reviews</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>INFO</h3>
+                    <ul>
+                        <li><a href="#">FAQ's</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>CONTACT</h3>
+                    <ul>
+                        <li><a href="#">+123 456 7890</a></li>
+                        <li><a href="#">info@websitename.com</a></li>
+                        <li><a href="#">123 Business St, Area Name,Zip State / Country.</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col newsletter">
+                    <h3>NEWSLETTER</h3>
+                    <p>Be the first to get exclusive offers and the latest news.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Type your email here..." />
+                        <button type="submit">Subscribe Now</button>
+                    </form>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-bottom">
+                <p>Copyrights © 2023 - Ridestears LLC. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+    <script>document.querySelectorAll('.rent-category-list li').forEach(item => {
+            item.addEventListener('click', function () {
+                document.querySelector('.rent-category-list li.active').classList.remove('active');
+                this.classList.add('active');
+            });
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,2041 @@
+@import url('https://fonts.cdnfonts.com/css/amcap-eternal');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --brand-orange: #FF6E1D;
+}
+
+
+body {
+    overflow-x: hidden;
+}
+
+.text-orange {
+    color: var(--brand-orange) !important;
+}
+
+.btn-orange {
+    background-color: var(--brand-orange);
+    color: white;
+    border: none;
+}
+
+.btn-orange:hover {
+    background-color: #FF6E1D;
+}
+
+
+.navbar-brand {
+    font-size: 30px;
+    margin-left: 30px;
+}
+
+.navbar-nav {
+    margin-right: 50px;
+    gap: 20px;
+}
+
+
+.navbar-nav .nav-link {
+    color: #333;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+
+.navbar-nav .nav-link:hover {
+    color: #ff6e1d !important;
+}
+
+
+.btn-orange {
+    background-color: #ff6e1d;
+    border: none;
+}
+
+.btn-orange:hover {
+    background-color: #333;
+    color: #fff !important;
+}
+
+
+@media (min-width: 992px) {
+    .navbar-nav {
+        gap: 20px;
+    }
+
+}
+
+
+@media (max-width: 991px) {
+    .navbar-brand {
+        margin-left: 0 !important;
+    }
+
+    .navbar-nav {
+        margin-right: 0 !important;
+        padding: 20px 0;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .ms-lg-3 {
+        margin-left: 0 !important;
+        margin-top: 10px;
+    }
+
+    .btn-orange {
+        width: 50%;
+    }
+}
+
+@media (max-width: 450px) {
+    .navbar-brand {
+        font-size: 20px;
+    }
+
+    .btn-orange {
+        width: 100%;
+    }
+}
+
+
+
+
+/* hero section */
+
+.hero-section {
+    min-height: 90vh;
+    /* display: flex; */
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.text-div {
+    padding-left: 40px;
+}
+
+.fw-bold {
+    font-family: 'AMCAP Eternal', sans-serif;
+    font-weight: 400 !important;
+}
+
+.lead {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    color: #6c757d;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    max-width: 90%;
+    margin-bottom: 30px;
+}
+
+.car-img {
+    width: 140%;
+    max-width: none;
+    height: auto;
+    display: block;
+    margin-top: 70px;
+    margin-right: -100px;
+    position: relative;
+    z-index: 2;
+}
+
+.curve-container {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+
+
+    line-height: 0;
+}
+
+.curve-container img {
+    display: block;
+    margin-top: -31%;
+    width: 100%;
+    height: auto;
+}
+
+.hero-slider {
+    position: relative;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+}
+
+.slide.active {
+    display: block;
+    animation: fadeIn 0s ease-in-out;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.slider-dots {
+    position: absolute;
+    bottom: 0px;
+    left: 3%;
+    /* transform: translateX(-50%); */
+    z-index: 5;
+}
+
+.slider-dots .dot {
+    height: 7px;
+    width: 7px;
+    margin: 4px;
+    background-color: #ccc;
+    display: inline-block;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.slider-dots .dot.active {
+    background-color: #ff6e1d;
+    transform: scale(1.2);
+}
+
+.slide.active .text-div {
+    animation: textFade 0.5s ease;
+}
+
+@keyframes textFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.slide.active .car-img {
+    animation: imgFade 0.5s ease;
+}
+
+@keyframes imgFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 991px) {
+    .car-img {
+        display: none !important;
+    }
+
+    .text-div {
+        text-align: center;
+        width: 100%;
+        padding-left: 0px;
+        padding: 0 20px;
+
+    }
+
+    .lead {
+        margin-left: auto;
+        margin-right: auto;
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 550px) {
+    .hero-section {
+        min-height: 80vh;
+    }
+
+    .curve-container img {
+        margin-top: 0;
+        bottom: 0;
+        left: 0;
+    }
+}
+
+
+
+
+/*features-section*/
+.features-section {
+    margin-top: 0px;
+    padding: 0px 0;
+    text-align: center;
+    overflow-x: hidden;
+    padding-top: 77px;
+}
+
+.main-heading {
+    font-size: 45px;
+    font-weight: 400;
+    font-family: 'AMCAP Eternal', sans-serif;
+    line-height: 1.2;
+}
+
+.main-heading span {
+    color: #ff6e1d;
+}
+
+.sub-text {
+    font-family: 'Montserrat', sans-serif;
+    max-width: 600px;
+    margin: 15px auto 60px;
+    color: #777;
+    font-size: 14px;
+    padding: 0 15px;
+}
+
+.features-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 120px;
+    padding: 0 20px;
+}
+
+.feature-box {
+    max-width: 300px;
+    flex: 1 1 300px;
+    text-align: center;
+}
+
+.feature-box h4 {
+    font-family: 'AMCAP Eternal', sans-serif;
+    font-size: 23px;
+    margin: 25px 0 10px;
+}
+
+.feature-box p {
+    font-family: 'Montserrat', sans-serif;
+    color: #777;
+    font-size: 14px;
+}
+
+.icon-box {
+    width: 70px;
+    height: 70px;
+    background: #f4f4f4;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.feature-box.active .icon-box {
+    background: #ff6e1d;
+    box-shadow: 0 10px 20px rgba(255, 110, 29, 0.2);
+}
+
+
+@media (max-width: 1024px) {
+    .features-grid {
+        gap: 30px;
+    }
+
+    .feature-box {
+        flex: 1 1 40%;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .features-grid {
+        margin-bottom: 60px;
+    }
+
+    .feature-box {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .feature-box h4 {
+        font-size: 20px;
+    }
+}
+
+
+/* Rent Section */
+.rent-section {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    text-align: left;
+    margin-top: 50px;
+}
+
+.rent-head span {
+    color: #ff6e1d;
+}
+
+.car-image {
+    flex: 1;
+}
+
+.car-image img {
+    max-width: 718px;
+    height: auto;
+    margin-left: -173px;
+    padding-right: 17px;
+}
+
+.rent-text {
+    flex: 1;
+    padding-right: 20px;
+}
+
+.rent-head {
+    font-family: 'AMCAP Eternal', sans-serif;
+    font-size: 42px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.rent-text p {
+    font-family: 'Montserrat', sans-serif;
+    color: #666;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.points {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 35px;
+    list-style: none;
+    padding: 0;
+}
+
+.points li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.read-btn {
+    background: #ff6e1d;
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.read-btn:hover {
+    background: #e05b10;
+}
+
+
+@media (max-width: 1199px) {
+    .car-image img {
+        margin-left: -50px;
+        max-width: 105%;
+    }
+
+    .rent-head {
+        font-size: 36px;
+    }
+
+    .rent-section {
+
+        text-align: left;
+        margin-top: -50px;
+    }
+}
+
+
+@media (max-width: 991px) {
+    .rent-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .car-image img {
+        /* margin-left: 0;
+        max-width: 90%;
+        margin-bottom: 30px; */
+        display: none;
+    }
+
+    .features-section {
+
+        padding: 20px 0;
+    }
+
+    .rent-text {
+        padding: 0 40px;
+    }
+
+    .points {
+        justify-content: center;
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: left;
+    }
+}
+
+@media (max-width: 768px) {
+    .features-section {
+        padding-top: 60px;
+    }
+
+    .main-heading {
+        font-size: 32px;
+    }
+
+    .features-grid {
+        gap: 30px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .main-heading {
+        font-size: 24px;
+    }
+
+    .rent-head {
+        font-size: 26px;
+    }
+
+    .points {
+        grid-template-columns: 1fr;
+        max-width: 280px;
+    }
+
+    .rent-text {
+        padding: 0 15px;
+    }
+
+    .feature-box {
+        flex: 1 1 100%;
+    }
+}
+
+/*  Brand Section  */
+.brand-section {
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+.brand-grid {
+    display: flex;
+    gap: 100px;
+    width: max-content;
+    animation: scrollBrand 20s linear infinite;
+    align-items: center;
+    margin-bottom: 5%;
+}
+
+.brand-item {
+    flex: 0 0 auto;
+}
+
+.brand-item img {
+    width: 100%;
+    display: block;
+}
+
+
+@keyframes scrollBrand {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.brand-grid:hover {
+    animation-play-state: paused;
+}
+
+
+@media (max-width: 992px) {
+    .brand-grid {
+        gap: 40px;
+        animation-duration: 18s;
+
+    }
+
+    .brand-item img {
+        width: 65px;
+    }
+}
+
+@media (max-width: 992px) {
+    .brand-grid {
+        gap: 40px;
+        animation-duration: 18s;
+        margin-bottom: 0;
+    }
+
+    .brand-item img {
+        width: 65px;
+    }
+}
+
+@media (max-width: 400px) {
+    .brand-grid {
+        gap: 20px;
+        animation-duration: 12s;
+        margin-bottom: 0;
+    }
+
+    .brand-item img {
+        width: 40px;
+    }
+}
+
+/* Car Cardss grid */
+.Cards-section {
+    padding-top: 10px;
+    text-align: center;
+
+}
+
+.Card-heading {
+    font-size: 45px;
+    font-weight: 400;
+    font-family: 'AMCAP Eternal', sans-serif;
+    margin-top: 2px;
+}
+
+.Card-heading span {
+    color: #ff6e1d;
+}
+
+.Card-sub-text {
+    font-family: 'Montserrat', sans-serif;
+    max-width: 600px;
+    margin: 15px auto 60px;
+    color: #777;
+    font-size: 14px;
+}
+
+
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.car-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0px 24px 50px 0px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    padding: 10px;
+    padding-bottom: 0px;
+
+}
+
+
+.car-card:hover {
+    transform: translateY(-10px);
+}
+
+.car-img-box {
+    background-color: #fff6f1;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.car-img-box img {
+    width: 100%;
+    max-height: 120px;
+    object-fit: contain;
+}
+
+.car-content {
+    padding: 20px 2px;
+}
+
+.car-content h3 {
+    font-family: 'AMCAP Eternal', sans-serif;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+
+.car-meta {
+    display: flex;
+    gap: 15px;
+    font-size: 12px;
+    color: #111111;
+    margin-bottom: 10px;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+.car-meta img {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+}
+
+
+.car-meta i {
+    font-size: 14px;
+}
+
+
+.car-content p {
+    font-size: 13px;
+    color: #666666;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.car-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding-top: 15px; */
+}
+
+.price {
+    font-size: 14px;
+    color: #333;
+}
+
+.price strong {
+    font-size: 18px;
+    color: #000;
+}
+
+.book-btn {
+    background: #FF6E1D;
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.book-btn:hover {
+    background: #333;
+    color: #fff;
+}
+
+.read-btn2 {
+    background: #ff6e1d;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    margin-top: 40px;
+}
+
+.read-btn2:hover {
+    background: #333;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .Cards-section {
+        padding: 19px 60px;
+    }
+
+    .Card-heading {
+        font-size: 24px;
+        line-height: 1.2;
+    }
+
+    .Card-sub-text {
+        font-size: 12px;
+        margin-bottom: 30px;
+    }
+
+    .card-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        width: 100%;
+        padding: 0 5px;
+    }
+
+    .car-card {
+        padding: 8px;
+        border-radius: 8px;
+    }
+
+    .car-img-box {
+        padding: 10px;
+        height: 100px;
+    }
+
+    .car-img-box img {
+        max-height: 80px;
+    }
+
+    .car-content {
+        padding: 10px 2px;
+    }
+
+    .car-content h3 {
+        font-size: 13px;
+        margin-bottom: 5px;
+    }
+
+    .car-meta {
+        gap: 5px;
+        font-size: 9px;
+        margin-bottom: 8px;
+    }
+
+    .car-meta img {
+        width: 12px;
+        height: 12px;
+    }
+
+    .car-content p {
+        display: none;
+    }
+
+    .car-footer {
+        flex-direction: column;
+        gap: 8px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .price {
+        font-size: 11px;
+    }
+
+    .price strong {
+        font-size: 14px;
+    }
+
+    .book-btn {
+        width: 100%;
+        padding: 6px 5px;
+        font-size: 10px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 426px) {
+    .Cards-section {
+        padding: 16px 10px;
+    }
+}
+
+@media (max-width: 380px) {
+    .Cards-section {
+        padding: 16px 10px;
+    }
+
+    .card-grid {
+        gap: 8px;
+    }
+
+    .car-meta {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* Main Section */
+
+.booking-banner {
+    padding: 100px 0;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-container {
+    background-color: #ff6e1d;
+    width: 100%;
+    max-width: 1400px;
+    min-height: 380px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    padding: 40px 0px;
+    padding-left: 113px;
+    position: relative;
+    z-index: 1;
+}
+
+.banner-content {
+    max-width: 50%;
+    color: #fff;
+    z-index: 10;
+}
+
+.banner-content h1 {
+    font-family: 'AMCAP Eternal', sans-serif;
+    font-size: clamp(24px, 3.2vw, 45px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.banner-content span {
+    color: #111111;
+}
+
+.banner-content p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    margin-bottom: 30px;
+    max-width: 494px;
+}
+
+.banner-img {
+    position: absolute;
+    right: clamp(-150px, -2vw, 20px);
+    top: 50%;
+    transform: translateY(-50%);
+    width: clamp(350px, 50vw, 750px);
+    z-index: 5;
+    pointer-events: none;
+}
+
+.banner-img img {
+    width: 122%;
+    display: block;
+}
+
+.black-btn {
+    background: #000;
+    color: #fff;
+    padding: 15px 35px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.black-btn:hover {
+    background: #333;
+    color: #fff;
+}
+
+
+
+
+@media (max-width: 1024px) {
+    .banner-img {
+        right: 41px;
+        width: 50vw;
+    }
+
+    .banner-container {
+        padding-left: 70px;
+    }
+}
+
+@media (max-width: 768px) {
+    .booking-banner {
+        padding: 50px 15px;
+    }
+
+    .banner-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 36px 20px;
+        height: auto;
+        overflow: hidden;
+    }
+
+    .banner-content {
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .banner-content h1 {
+        font-size: 30px;
+    }
+
+    .banner-content p {
+        margin: 0 auto 30px;
+        font-size: 16px;
+    }
+
+    .banner-img {
+        position: relative;
+        top: 0;
+        right: 0;
+        transform: none;
+        width: 100%;
+        max-width: 450px;
+        margin-bottom: -60px;
+
+    }
+}
+
+@media (max-width: 480px) {
+    .banner-content h1 {
+        font-size: 26px;
+    }
+
+    .banner-container {
+        padding-top: 30px;
+    }
+
+    .black-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+/* our client quotes */
+
+.our-section {
+    margin-top: 5%;
+    padding: 10px 0 80px;
+    text-align: center;
+}
+
+.our-heading {
+    font-size: 45px;
+    font-weight: 400;
+    font-family: 'AMCAP Eternal', sans-serif;
+    margin-bottom: 1.3%;
+}
+
+.our-heading span {
+    color: #ff6e1d;
+}
+
+.our-sub-text {
+    font-family: 'Montserrat', sans-serif;
+    max-width: 600px;
+    margin: 15px auto 50px;
+    color: #777;
+    font-size: 14px;
+}
+
+.our-clients-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.our-clients-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    width: 90%;
+    margin-bottom: 40px;
+}
+
+.our-client-card {
+    background: #fff;
+    padding: 45px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 90px 0px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    text-align: left;
+}
+
+.quote-icon img {
+    width: 50px;
+    margin-bottom: 20px;
+    transition: all 0.9s ease;
+}
+
+
+.our-client-card:hover .quote-icon img {
+    content: url('images/qoute-img-orange.png');
+    transform: scale(1.1);
+    opacity: 0.9;
+}
+
+.our-client-card p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    color: #666666;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.client-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.client-info img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px dashed #ddd;
+    padding: 3px;
+}
+
+.our-client-card .client-info img {
+    border-color: #ff6e1d;
+}
+
+.client-details h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0;
+    color: #111;
+}
+
+.our-client-card.active .client-details h4 {
+    color: #ff6e1d;
+}
+
+.client-details span {
+    font-size: 13px;
+    color: #999;
+}
+
+.our-clients-dots {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.our-client-card:hover .client-details h4 {
+    color: #ff6e1d !important;
+}
+
+
+
+@media (max-width: 768px) {
+    .our-heading {
+        font-size: 32px;
+    }
+
+    .our-section {
+        padding: 50px 0;
+        text-align: center;
+    }
+
+    .our-sub-text {
+        max-width: 90%;
+        margin: 15px auto 30px;
+    }
+
+
+    .our-clients-grid {
+        grid-template-columns: 1fr;
+        width: 90%;
+        margin: 0 auto;
+        gap: 30px;
+    }
+
+    .our-client-card {
+        padding: 30px 20px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+    .quote-icon {
+        display: block;
+        margin: 0 auto 15px;
+    }
+
+    .client-info {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 10px;
+        border-top: 1px solid #eee;
+        padding-top: 20px;
+        width: 100%;
+    }
+
+
+    .newsletter-form {
+        align-items: center;
+    }
+
+    .newsletter-form input {
+        text-align: center;
+    }
+
+
+    .our-clients-dots {
+        justify-content: center;
+        margin-top: 30px;
+    }
+}
+
+
+/* footer section */
+.footer-section {
+    background-image: url('images/footer-background-img.jpg');
+    color: #fff;
+    padding: 60px 0 20px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.footer-logo {
+    font-family: 'AMCAP Eternal', sans-serif;
+    font-size: 49px;
+    letter-spacing: 2px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons a {
+    width: 35px;
+    height: 35px;
+    background: #333333;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #ff6e1d;
+    color: #fff;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding: 40px 0;
+}
+
+.footer-col h3 {
+    color: #ff6e1d;
+    font-size: 23px;
+    margin-bottom: 25px;
+    font-weight: bold;
+    font-family: 'AMCAP Eternal', sans-serif;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 29px;
+}
+
+.footer-col ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.footer-col ul li a:hover {
+    color: #ff6e1d;
+}
+
+.footer-col p {
+    color: #ffffff;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.newsletter-form input {
+    background: transparent;
+    border: 1.5px solid #ffffff;
+    padding: 12px;
+    color: #ffffff;
+    border-radius: 4px;
+    font-size: 13px;
+    width: 350px;
+}
+
+.newsletter-form button {
+    background: #ff6e1d;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    text-transform: uppercase;
+    font-size: 12px;
+    width: 152px;
+}
+
+.footer-divider {
+    border: 0;
+    border-top: 1px solid #FFFFFF;
+    opacity: 20%;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 12px;
+    color: #777;
+}
+
+@media (max-width: 1024px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .newsletter-form input {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-top {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .footer-col h3 {
+        margin-bottom: 15px;
+        font-size: 20px;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .newsletter-form {
+        align-items: center;
+    }
+
+    .newsletter-form input {
+        width: 100%;
+        max-width: 70%;
+    }
+
+    .newsletter-form button {
+        width: 50%;
+    }
+
+    .footer-logo {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-section {
+        padding: 40px 0 20px;
+    }
+
+    .footer-col ul li a {
+        font-size: 14px;
+    }
+}
+
+
+
+
+
+/* ---------------------------------------------------ABOUT US PAGE CSS START------------------------------------------------------- */
+
+
+
+
+
+
+/* Navbar */
+.navbar {
+    background-color: transparent !important;
+    position: relative;
+    z-index: 10;
+}
+
+
+/* Hero Section */
+.custom-about-hero {
+    position: relative;
+    padding: 166px 0 164px 0;
+    background-image: url('images/orange-hero-curve-2.png');
+    transform: translateY(-14%);
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    background-position: center top;
+    background-color: #fff;
+    margin-top: -20px;
+}
+
+
+.hero-main-text {
+    font-family: 'AMCAP Eternal';
+    font-weight: 400;
+    font-style: 'regular';
+    font-size: 80px;
+    color: #1a1a1a;
+    letter-spacing: -3px;
+    line-height: 1;
+    margin-bottom: 0;
+}
+
+
+.hero-sub-text {
+    font-size: 16px;
+    color: #666666;
+    font-weight: 400;
+    margin-top: 10px;
+}
+
+.active-link {
+    color: #666666;
+}
+
+
+@media (max-width: 768px) {
+    .hero-main-text {
+        font-size: 55px;
+    }
+
+    .custom-about-hero {
+        padding: 60px 0 120px 0;
+        background-size: cover;
+    }
+}
+
+.features-section-for-about .features-section {
+    padding-top: 0px;
+
+}
+
+
+/* <!-- ABOUT PARAGRAPH --> */
+
+.about-description-section {
+    padding: 0px 0;
+    background-color: #fff;
+}
+
+.description-text {
+    font-family: 'Montserrat';
+    font-size: 16px;
+    color: #666666;
+    line-height: 1.6;
+    text-align: justify;
+    font-weight: 300;
+    max-width: 980px;
+    margin: 0 auto;
+
+}
+
+@media (max-width: 768px) {
+    .description-text {
+        text-align: left;
+        padding: 0 15px;
+    }
+}
+
+/* fact section */
+.facts-section {
+    background-color: #fff;
+    padding: 100px 0;
+    margin-bottom: 2%;
+}
+
+.facts-title {
+    font-family: 'AMCAP Eternal';
+    font-weight: 400;
+    font-size: clamp(32px, 5vw, 45px);
+    letter-spacing: -1px;
+    color: #000;
+}
+
+.facts-subtitle {
+    font-family: 'Montserrat';
+    color: #666666;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 16px;
+    letter-spacing: 0%;
+}
+
+.text-orange {
+    color: #ff6e1d;
+}
+
+.fact-box {
+    padding: 0px;
+    transition: transform 0.3s ease;
+}
+
+.fact-box:hover {
+    transform: translateY(-10px);
+}
+
+.fact-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 25px;
+    transform: translateY(27%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fact-icon img {
+    max-width: 400%;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.fact-number {
+    font-family: 'AMCAP Eternal';
+    font-weight: 400;
+    font-style: 'regular';
+    font-size: 25px;
+    color: #000;
+    margin-bottom: 0;
+    margin-top: 50px;
+}
+
+.fact-number::after {
+    content: "+";
+    color: #ff6e1d;
+    margin-left: 2px;
+}
+
+.fact-label {
+    font-family: 'Montserrat', sans-serif;
+    color: #666;
+    font-size: 14px;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 22px;
+}
+
+
+
+
+/* -----------------------------------------RENT A CAR PAGE CSS START------------------------------------------------------- */
+
+
+.rent-sidebar { 
+    width: 270px; 
+}
+
+.rent-search-wrapper { 
+    height: 65px;
+    background-color: #FAFAFA; 
+    border: 1px solid #eee;
+    border-radius: 12px; 
+    display: flex;
+    align-items: center; 
+    padding: 8px; 
+    margin-bottom: 30px;
+}
+
+.rent-search-wrapper input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    /* padding-left: 10px; */
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    color: #999; 
+    font-size: 16px;
+}
+
+.rent-search-btn {
+    background-color: #FF6E1D;
+    border: none;
+    width: 56px; 
+    height: 50px; 
+    border-radius: 12px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.rent-search-btn img {
+    width: 24px; 
+    height: auto;
+    object-fit: contain;
+}
+
+.rent-search-btn:hover {
+    background-color: #f2661b;
+    transform: scale(0.95); 
+}
+
+
+.section-title {
+    font-family: 'AMCAP Eternal', sans-serif;
+    font-weight: 400;
+    font-size: 18rent-search-wrapper inputpx;
+    margin-bottom: 20px;
+    color: #000;
+}
+.price-slider-container {
+    position: relative; 
+    width: 100%;
+    height: 20px; 
+    display: flex;
+    align-items: center; 
+    margin-bottom: 10px;
+}
+
+.price-section { 
+    background-color: #FAFAFA; 
+    padding: 30px 20px; 
+    border-radius: 8px; 
+    width: 270px; 
+}
+
+
+.slider-track {
+    height: 4px;
+    width: 100%;
+    background: #ffe4d5;
+    border-radius: 10px;
+    position: absolute;
+    z-index: 1;
+}
+
+.slider-dot {
+    width: 16px;
+    height: 16px;
+    background: #fff;
+    border: 2px solid #ff6e1d;
+    border-radius: 50%;
+    position: relative;
+    top: -6px;
+}
+
+input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    outline: none;
+    position: absolute;
+    background: transparent;
+    pointer-events: none; 
+    z-index: 2; 
+    margin: 0;
+    padding: 0;
+}
+
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 18px;
+    width: 18px;
+    background: #fff;
+    border: 2px solid #ff6e1d;
+    border-radius: 50%;
+    cursor: pointer;
+    pointer-events: auto; 
+    margin-top: 0; 
+    box-shadow: 0 0 2px rgba(0,0,0,0.1);
+}
+
+input[type="range"]::-moz-range-thumb {
+    height: 18px;
+    width: 18px;
+    background: #fff;
+    border: 2px solid #ff6e1d;
+    border-radius: 50%;
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+
+.price-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px; 
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    color: #666;
+}
+
+.left-dot {
+    left: 15%;
+}
+
+.right-dot {
+    right: 15%;
+}
+.rent-category-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 36px;
+}
+
+.rent-category-list li {
+    display: flex;
+    align-items: center;
+    gap: 16px; 
+    margin-bottom: 25px; 
+    color: #b1b1b1; 
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    transition: 0.3s;
+}
+
+
+.rent-category-list li {
+    color: #C4C4C4;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-icon {
+    width: 20px;
+    height: auto;
+}
+
+
+.rent-category-list li.active {
+    color: #ff6e1d; 
+    font-weight: 600;
+}
+
+.rent-category-list li.active .nav-icon {
+
+    content: url('images/loading-vector-orange.png'); 
+}
+
+
+
+.category-section{
+    margin-top: 15%;
+}
+
+
+.rent-category-list li.active {
+    color: #ff6e1d;
+    font-weight: 600;
+}
+
+.rent-category-list li.active .custom-radio {
+    border-color: #ff6e1d;
+}
+
+
+.rent-category-list li.active .custom-radio::after {
+    content: '\2713'; 
+    font-size: 11px;
+    font-weight: 900;
+    color: #ff6e1d;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+.rent-category-list li:hover {
+    color: #ff6e1d;
+}
+.rent-category-list li:hover .custom-radio {
+    border-color: #ff6e1d;
+}
+
+.rent-sort-container {
+    display: flex;
+    align-items: center;
+    background: #FAFAFA;
+    padding: 10px 25px;
+    border-radius: 12px; 
+    position: relative;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.sort-label {
+    color: #5D5A6F99;
+    font-size: 14px;
+    margin-right: 5px;
+}
+
+.rent-sort-select {
+    border: none;
+    outline: none;
+    font-weight: 600;
+    font-size: 14px;
+    color: #0A033C;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    background: transparent;
+    padding-right: 25px; 
+}
+
+
+.rent-sort-container::after {
+    content: '⌵'; 
+    font-size: 18px;
+    color: #ff6e1d; 
+    position: absolute;
+    right: 20px;
+    pointer-events: none;
+    font-weight: bold;
+}
+
+
+.rent-sort-container:hover {
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+
+.rent-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+.pagi-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px; 
+    font-family: 'Montserrat', sans-serif;
+    color: #1a1b4b; 
+}
+
+
+.pagi-btn {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+
+.pagi-prev-btn {
+    background-color: #fff8f5; 
+    color: #ff6e1d;
+}
+
+
+.pagi-next-btn.active-state {
+    background-color: #ff6e1d;
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(255, 110, 29, 0.25); /* Orange shadow */
+}
+
+
+.pagi-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+
+.pagi-current-box {
+    background-color: #f5f6f8; 
+    padding: 10px 20px;
+    border-radius: 10px;
+    min-width: 55px;
+    text-align: center;
+    font-weight: 600;
+    color: #333;
+}
+.pagi-total {
+    white-space: nowrap;
+    display: inline-block;
+}
+
+
+.pagi-info {
+    display: flex;
+    align-items: center;
+    gap: 12px; 
+    font-size: 16px;
+}
+.pagi-label, .pagi-total {
+    color: #1a1b4b;
+}
+
+.pagi-btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .rent-card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .rent-card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --- FULL RESPONSIVE UPDATES --- */
+
+@media (max-width: 1200px) {
+    .rent-card-grid {
+        grid-template-columns: repeat(2, 1fr); /* Tablets par 2 cards */
+    }
+}
+
+@media (max-width: 991px) {
+    .rent-sidebar {
+        width: 100%; /* Sidebar full width ho jayega */
+        margin-bottom: 50px;
+    }
+    
+    .price-section {
+        width: 100%; /* Price box bhi full width */
+    }
+
+    .rent-card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    /* Pagination ko mobile par set karne ke liye */
+    .pagi-container {
+        gap: 10px;
+        flex-wrap: wrap; /* Agar jagah kam ho toh niche move ho jaye */
+    }
+
+    .pagi-info {
+        order: 3; /* Mobile par text niche aa jaye buttons ke */
+        width: 100%;
+        justify-content: center;
+        margin-top: 15px;
+    }
+
+    .pagi-btn {
+        width: 40px; /* Buttons thode chhote */
+        height: 40px;
+    }
+}
+
+@media (max-width: 576px) {
+    .rent-card-grid {
+        grid-template-columns: 1fr; /* Mobile par 1 card */
+    }
+
+    .rent-sort-container {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .section-title {
+        text-align: center;
+    }
+
+    .rent-category-list li {
+        justify-content: flex-start;
+        padding-left: 20px;
+    }
+    
+    /* Search bar mobile par thodi chhoti */
+    .rent-search-wrapper {
+        height: 55px;
+    }
+}
